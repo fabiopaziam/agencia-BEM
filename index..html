@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- ===== Cabeçalho ===== -->
+    <header class="header">
+        <div class="header__logo">Agência Criativa Web</div>
+        
+        <nav class="header__nav" id="menu">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="#home">Home</a></li>
+                <li class="nav__item"><a class="nav__link" href="#sobre">Sobre Nós</a></li>
+                <li class="nav__item"><a class="nav__link" href="#servicos">Serviços</a></li>
+                <li class="nav__item"><a class="nav__link" href="#depoimentos">Depoimentos</a></li>
+                <li class="nav__item"><a class="nav__link" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="header__toggle" id="menu-toggle">&#9776;</div>
+    </header>
+
+    <!-- ===== Banner ===== -->
+    <section id="home" class="banner">
+        <h1 class="banner__title">Transformando ideias em experiências digitais incríveis</h1>
+        <p class="banner__subtitle">Design moderno, responsivo e focado no usuário</p>
+    </section>
+
+    <!-- ===== Sobre Nós ===== -->
+    <section id="sobre" class="about">
+        <h2 class="section-title">Sobre Nós</h2>
+        <p class="about__text">
+            Somos uma agência especializada em design digital, apaixonada por criar soluções visuais que encantam e conectam pessoas. 
+            Nossos valores incluem criatividade, inovação e compromisso com resultados.
+        </p>
+    </section>
+
+    <!-- ===== Serviços ===== -->
+    <section id="servicos" class="services">
+        <h2 class="section-title">Serviços</h2>
+        <div class="services__grid">
+            <div class="services__card">Design Gráfico</div>
+            <div class="services__card">Desenvolvimento Web</div>
+            <div class="services__card">Branding</div>
+            <div class="services__card">Marketing Digital</div>
+            <div class="services__card">UX/UI Design</div>
+            <div class="services__card">Fotografia e Vídeo</div>
+        </div>
+    </section>
+
+    <!-- ===== Depoimentos ===== -->
+    <section id="depoimentos" class="testimonials">
+        <h2 class="section-title">Depoimentos</h2>
+        <blockquote class="testimonials__quote">"A Agência Criativa Web superou todas as nossas expectativas!" – João Silva</blockquote>
+        <blockquote class="testimonials__quote">"Trabalho impecável e atendimento excelente." – Maria Oliveira</blockquote>
+    </section>
+
+    <!-- ===== Contato ===== -->
+    <section id="contato" class="contact">
+        <h2 class="section-title">Contato</h2>
+        <p class="contact__info">Endereço: Rua Exemplo, 123 - São Paulo, SP</p>
+        <p class="contact__info">Telefone: (11) 99999-9999</p>
+        <p class="contact__info">Email: contato@agenciacriativa.com</p>
+        
+        <form class="contact__form">
+            <input class="contact__input" type="text" placeholder="Seu nome" required>
+            <input class="contact__input" type="email" placeholder="Seu e-mail" required>
+            <textarea class="contact__textarea" placeholder="Sua mensagem" required></textarea>
+            <button class="contact__button" type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- ===== Rodapé ===== -->
+    <footer class="footer">
+        <p class="footer__text">&copy; 2025 Agência Criativa Web - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
